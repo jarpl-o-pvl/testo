@@ -1,0 +1,124 @@
+{"time": "2026-12-30 20:39:59", "task": "просканируй весь проект, изучи структуру файлов и объясни архитектуру", "steps": 2, "ok": true, "files": [], "created": [], "deleted": [], "renamed": []}
+{"time": "2026-12-30 20:40:55", "task": "найди все ошибки в коде и самостоятельно исправь их", "steps": 1, "ok": true, "files": [], "created": [], "deleted": [], "renamed": []}
+{"time": "2026-12-30 20:41:21", "task": "ты не начал проверку сделай", "steps": 2, "ok": true, "files": [], "created": [], "deleted": [], "renamed": []}
+{"time": "2026-12-30 20:41:59", "task": "да", "steps": 2, "ok": true, "files": [], "created": [], "deleted": [], "renamed": []}
+{"time": "2026-12-30 20:42:41", "task": "прочитай файл 1.html и расскажи что в нем находится", "steps": 2, "ok": true, "files": [], "created": [], "deleted": [], "renamed": []}
+{"time": "2026-12-30 20:43:02", "task": "почему чтение оборвалось", "steps": 1, "ok": true, "files": [], "created": [], "deleted": [], "renamed": []}
+{"time": "2026-12-30 20:44:04", "task": "Дочитай разными кусками используя агенты и субагенты полностью прочитай файл", "steps": 2, "ok": true, "files": [], "created": [], "deleted": [], "renamed": []}
+{"time": "2026-12-30 20:45:48", "task": "тогда расскажи что находится в этих строках и что делает этот код", "steps": 1, "ok": true, "files": [], "created": [], "deleted": [], "renamed": []}
+{"time": "2026-12-30 20:46:20", "task": "прочитай 1.html все 196 строк и расскажи о низ", "steps": 2, "ok": true, "files": [], "created": [], "deleted": [], "renamed": []}
+{"time": "2026-12-30 20:47:24", "task": "создай небольшое приложение на html и проверь его работу", "steps": 2, "ok": true, "files": [], "created": [], "deleted": [], "renamed": []}
+{"time": "2026-12-30 20:47:54", "task": "удали файл 1.html я разрешаю", "steps": 1, "ok": true, "files": [], "created": [], "deleted": [], "renamed": []}
+{"time": "2026-12-30 20:48:04", "task": "да удаляй", "steps": 2, "ok": true, "files": ["1.html"], "created": [], "deleted": ["1.html"], "renamed": []}
+{"time": "2026-12-30 20:50:45", "task": "Собери требования/архитектуру: предложи минимальный функционал и структуру файлов. Определи, как лучше проверить работу в проекте (какие инструменты/команды использовать).", "steps": 1, "ok": true, "files": [], "created": [], "deleted": [], "renamed": []}
+{"time": "2026-12-30 20:50:46", "task": "Проверь корректность работы приложения после разработки: синтаксис (минимум), базовые сценарии (добавить/удалить задачу, таймер start/pause/reset если есть). Дай список проверок и ожидаемые результаты.", "steps": 2, "ok": true, "files": [], "created": [], "deleted": [], "renamed": []}
+{"time": "2026-12-30 20:50:47", "task": "Создай небольшой офлайн HTML-приложение (одна страница: index/app.html) с понятной функциональностью (например, ToDo + таймер). Добавь CSS/JS внутри или рядом. Убедись, что код чистый и работает в браузере.", "steps": 1, "ok": true, "files": [], "created": [], "deleted": [], "renamed": []}
+{"time": "2026-12-30 20:50:51", "task": "запусти трех субагентов параллельно разработчика тестировщика и аналитика", "steps": 2, "ok": true, "files": [], "created": [], "deleted": [], "renamed": []}
+{"time": "2026-12-30 21:02:01", "task": "проверь git, создай ветку, сделай коммит, изучи историю и выполни откат тестового изменнения", "steps": 1, "ok": true, "files": [], "created": [], "deleted": [], "renamed": []}
+{"time": "2026-12-30 21:02:11", "task": "разрешаю", "steps": 1, "ok": true, "files": [], "created": [], "deleted": [], "renamed": []}
+{"time": "2026-12-30 21:02:41", "task": "ну выполняй ты не выполнил можешь вызывать агентов и субагентов для этого", "steps": 1, "ok": true, "files": [], "created": [], "deleted": [], "renamed": []}
+{"time": "2026-12-30 21:03:18", "task": "ну запусти ты не запускаешь", "steps": 2, "ok": true, "files": [], "created": [], "deleted": [], "renamed": []}
+{"time": "2026-12-30 21:04:12", "task": "проверь mcp hooks и skills", "steps": 2, "ok": true, "files": [], "created": [], "deleted": [], "renamed": []}
+{"time": "2026-12-30 21:06:02", "task": "проверь все твои навыки", "steps": 1, "ok": true, "files": [], "created": [], "deleted": [], "renamed": []}
+{"time": "2026-12-30 21:06:17", "task": "проверь все твои функции", "steps": 1, "ok": true, "files": [], "created": [], "deleted": [], "renamed": []}
+{"time": "2026-12-30 21:06:27", "task": "проверь сам все", "steps": 1, "ok": true, "files": [], "created": [], "deleted": [], "renamed": []}
+{"time": "2026-12-30 21:08:02", "task": "какие агенты у тебя есть", "steps": 1, "ok": true, "files": [], "created": [], "deleted": [], "renamed": []}
+{"time": "2026-12-30 21:08:37", "task": "по", "steps": 1, "ok": true, "files": [], "created": [], "deleted": [], "renamed": []}
+{"time": "2026-12-30 21:08:58", "task": "подключи все субагенты чтобы проверить этот проект", "steps": 1, "ok": true, "files": [], "created": [], "deleted": [], "renamed": []}
+{"time": "2026-12-30 21:21:43", "task": "ты не запустил", "steps": 1, "ok": true, "files": [], "created": [], "deleted": [], "renamed": []}
+{"time": "2026-12-30 21:22:02", "task": "Проверь сборку/качество: запусти code_check по проекту и найди очевидные ошибки импорта/циклы/неиспользуемые импорты. Дай список конкретных файлов, которые требуют правки.", "steps": 1, "ok": true, "files": [], "created": [], "deleted": [], "renamed": []}
+{"time": "2026-12-30 21:22:03", "task": "Проведи диагностику: найди команды запуска (package.json/pyproject/Makefile), попробуй минимальный запуск (без долгих сервисов), затем посмотри логи/ошибки.", "steps": 1, "ok": true, "files": [], "created": [], "deleted": [], "renamed": []}
+{"time": "2026-12-30 21:22:05", "task": "Найди и запусти run_tests (или ближайшую команду), собери отчет/процент. Если тестов нет — проверь наличие фреймворков и как их запускать.", "steps": 2, "ok": true, "files": [], "created": [], "deleted": [], "renamed": []}
+{"time": "2026-12-30 21:22:08", "task": "Сделай первичную карту проекта: структура, точки входа, зависимости, наличие тестов, потенциальные проблемные места. Выведи конкретные файлы/компоненты для проверки.", "steps": 2, "ok": true, "files": [], "created": [], "deleted": [], "renamed": []}
+{"time": "2026-12-30 21:22:11", "task": "опять не запустил не имитируй запуск", "steps": 2, "ok": true, "files": [], "created": [], "deleted": [], "renamed": []}
+{"time": "2026-12-30 21:22:35", "task": "прочитай", "steps": 1, "ok": true, "files": [], "created": [], "deleted": [], "renamed": []}
+{"time": "2026-12-30 21:22:51", "task": "любой", "steps": 2, "ok": true, "files": [], "created": [], "deleted": [], "renamed": []}
+{"time": "2026-12-30 21:23:12", "task": "создай маленбктй файл на 50 строк по игру да или нет", "steps": 1, "ok": true, "files": [], "created": [], "deleted": [], "renamed": []}
+{"time": "2026-12-30 21:23:41", "task": "теперь проанализируй его строчки и пришли мне объяснение каждой строки", "steps": 1, "ok": true, "files": [], "created": [], "deleted": [], "renamed": []}
+{"time": "2026-12-30 21:31:00", "task": "пиши чето", "steps": 1, "ok": true, "files": [], "created": [], "deleted": [], "renamed": []}
+{"time": "2026-12-30 22:15:02", "task": "дп", "steps": 1, "ok": true, "files": [], "created": [], "deleted": [], "renamed": []}
+{"time": "2026-12-30 22:15:50", "task": "привет", "steps": 1, "ok": true, "files": [], "created": [], "deleted": [], "renamed": []}
+{"time": "2026-12-30 22:16:17", "task": "Найди потенциальные проблемы в коде: ошибки/антипаттерны, дубликаты, неиспользуемые импорты, циклы импортов, нестабильные места. Предложи конкретные правки.", "steps": 2, "ok": true, "files": [], "created": [], "deleted": [], "renamed": []}
+{"time": "2026-12-30 22:16:20", "task": "Проанализируй архитектуру проекта: ключевые модули, точки входа, как связаны слои (UI/API/DB/worker), конфиги и зависимости.", "steps": 3, "ok": true, "files": [], "created": [], "deleted": [], "renamed": []}
+{"time": "2026-12-30 22:16:30", "task": "Оцени качество/тестируемость: какие тесты есть, что они покрывают, есть ли запускаемые команды, и какие места чаще всего ломаются. Предложи план проверки/добавления тестов.", "steps": 1, "ok": true, "files": [], "created": [], "deleted": [], "renamed": []}
+{"time": "2026-12-30 22:16:34", "task": "Запусти 3 агента на анализирование кода", "steps": 3, "ok": true, "files": [], "created": [], "deleted": [], "renamed": []}
+{"time": "2026-12-30 22:17:08", "task": "прочитай index.html и расскажи понятным языком что там написано", "steps": 2, "ok": true, "files": [], "created": [], "deleted": [], "renamed": []}
+{"time": "2026-12-30 22:17:29", "task": "давай", "steps": 2, "ok": true, "files": [], "created": [], "deleted": [], "renamed": []}
+{"time": "2026-12-30 22:18:09", "task": "запуш все файлы в репозиторий", "steps": 1, "ok": true, "files": [], "created": [], "deleted": [], "renamed": []}
+{"time": "2026-12-30 22:18:16", "task": "да", "steps": 1, "ok": true, "files": [], "created": [], "deleted": [], "renamed": []}
+{"time": "2026-12-30 22:18:33", "task": "Запусти эти команды", "steps": 2, "ok": true, "files": [], "created": [], "deleted": [], "renamed": []}
+{"time": "2026-12-30 22:19:07", "task": "создай репозиторий с именим testo", "steps": 4, "ok": true, "files": [], "created": [], "deleted": [], "renamed": []}
+{"time": "2026-12-30 22:19:32", "task": "ты создал репозиторий?", "steps": 1, "ok": true, "files": [], "created": [], "deleted": [], "renamed": []}
+{"time": "2026-12-30 22:20:22", "task": "пушь", "steps": 9, "ok": true, "files": [], "created": [], "deleted": [], "renamed": []}
+{"time": "2026-12-30 22:24:18", "task": "закоммить все изменения", "steps": 1, "ok": true, "files": [], "created": [], "deleted": [], "renamed": []}
+{"time": "2026-12-30 22:24:35", "task": "давай закоммить", "steps": 3, "ok": true, "files": [], "created": [], "deleted": [], "renamed": []}
+{"time": "2026-12-30 22:25:00", "task": "покажи файлы которые лежат в этом репозитории", "steps": 1, "ok": true, "files": [], "created": [], "deleted": [], "renamed": []}
+{"time": "2026-12-30 22:25:07", "task": "давай", "steps": 1, "ok": true, "files": [], "created": [], "deleted": [], "renamed": []}
+{"time": "2026-12-30 22:25:17", "task": "ну выводи", "steps": 2, "ok": true, "files": [], "created": [], "deleted": [], "renamed": []}
+{"time": "2026-12-30 22:25:29", "task": "что лежит в папке проекта", "steps": 2, "ok": true, "files": [], "created": [], "deleted": [], "renamed": []}
+{"time": "2026-12-30 22:26:20", "task": "проанализируй этот файл и расскажи о не", "steps": 3, "ok": true, "files": [], "created": [], "deleted": [], "renamed": []}
+{"time": "2026-12-30 22:26:38", "task": "расскажи на понятном языке чтобы понял обычный человек", "steps": 1, "ok": true, "files": [], "created": [], "deleted": [], "renamed": []}
+{"time": "2026-12-30 22:26:54", "task": "выведи в чат первые 20 строк", "steps": 1, "ok": true, "files": [], "created": [], "deleted": [], "renamed": []}
+{"time": "2026-12-30 22:27:01", "task": "выводи", "steps": 1, "ok": true, "files": [], "created": [], "deleted": [], "renamed": []}
+{"time": "2026-12-30 22:27:12", "task": "молодец", "steps": 1, "ok": true, "files": [], "created": [], "deleted": [], "renamed": []}
+{"time": "2026-12-30 22:27:20", "task": "ты поумнел", "steps": 1, "ok": true, "files": [], "created": [], "deleted": [], "renamed": []}
+{"time": "2026-12-30 22:27:37", "task": "меня зовут ярик", "steps": 1, "ok": true, "files": [], "created": [], "deleted": [], "renamed": []}
+{"time": "2026-12-30 22:27:46", "task": "а как тебя зовут", "steps": 1, "ok": true, "files": [], "created": [], "deleted": [], "renamed": []}
+{"time": "2026-12-30 22:27:58", "task": "ты будешь белкой", "steps": 1, "ok": true, "files": [], "created": [], "deleted": [], "renamed": []}
+{"time": "2026-12-30 22:29:11", "task": "создай мне программу чтобы вывел в терминал линукса красивую анимацию глаза через символы unicode", "steps": 3, "ok": true, "files": [], "created": [], "deleted": [], "renamed": []}
+{"time": "2026-12-30 22:29:50", "task": "да создай все и с поворотом ток не выводи код в чат", "steps": 5, "ok": true, "files": ["eye_animation.py"], "created": ["eye_animation.py"], "deleted": [], "renamed": []}
+{"time": "2026-12-30 22:29:58", "task": "как ее запустить", "steps": 1, "ok": true, "files": [], "created": [], "deleted": [], "renamed": []}
+{"time": "2026-12-30 22:32:04", "task": "красиво но сделай во весь терминал реальный глаз красивый", "steps": 7, "ok": true, "files": [], "created": [], "deleted": [], "renamed": []}
+{"time": "2026-12-30 22:32:21", "task": "Запускай", "steps": 2, "ok": true, "files": [], "created": [], "deleted": [], "renamed": []}
+{"time": "2026-12-30 22:32:58", "task": "двай", "steps": 5, "ok": true, "files": ["<путь>"], "created": ["<путь>"], "deleted": [], "renamed": []}
+{"time": "2026-12-30 22:33:09", "task": "ты сделал?", "steps": 1, "ok": true, "files": [], "created": [], "deleted": [], "renamed": []}
+{"time": "2026-12-30 22:33:25", "task": "Если есть ошибки, локализуй (судя по traceback), предложи точечный фикс и проверь повторно.", "steps": 2, "ok": true, "files": [], "created": [], "deleted": [], "renamed": []}
+{"time": "2026-12-30 22:33:26", "task": "Проверь, как сейчас запускается скрипт: выполни python3 eye_animation.py (на короткое время) или хотя бы code_check/синтаксис; собери ошибки, если есть.", "steps": 2, "ok": true, "files": [], "created": [], "deleted": [], "renamed": []}
+{"time": "2026-12-30 22:33:40", "task": "Проверь наличие eye_animation.py в /home/eviuf/Просто, прочитай текущий файл и предложи/подготовь обновление под “реальный глаз во весь терминал” (какой подход/символы/логика).", "steps": 3, "ok": true, "files": [], "created": [], "deleted": [], "renamed": []}
+{"time": "2026-12-30 22:33:44", "task": "запусти агенты чтобы они проверили", "steps": 2, "ok": true, "files": [], "created": [], "deleted": [], "renamed": []}
+{"time": "2026-12-30 22:34:37", "task": "А кто тебя создал?", "steps": 1, "ok": true, "files": [], "created": [], "deleted": [], "renamed": []}
+{"time": "2026-12-30 22:34:53", "task": "какая у тебя модель", "steps": 1, "ok": true, "files": [], "created": [], "deleted": [], "renamed": []}
+{"time": "2026-12-30 22:35:03", "task": "давай", "steps": 1, "ok": true, "files": [], "created": [], "deleted": [], "renamed": []}
+{"time": "2026-12-30 22:35:12", "task": "давай", "steps": 2, "ok": true, "files": [], "created": [], "deleted": [], "renamed": []}
+{"time": "2026-12-30 22:35:39", "task": "давай проверим тебя я создам файл а ты напишешь что я туда написал?", "steps": 1, "ok": true, "files": [], "created": [], "deleted": [], "renamed": []}
+{"time": "2026-12-30 22:36:42", "task": "давай test.txt", "steps": 1, "ok": true, "files": [], "created": [], "deleted": [], "renamed": []}
+{"time": "2026-12-30 22:37:32", "task": "я создал test.txt прочитай", "steps": 2, "ok": true, "files": [], "created": [], "deleted": [], "renamed": []}
+{"time": "2026-12-30 22:38:40", "task": "ты рил работает ты крутой", "steps": 1, "ok": true, "files": [], "created": [], "deleted": [], "renamed": []}
+{"time": "2026-12-30 22:39:01", "task": "выведи весь набор смайликов", "steps": 1, "ok": true, "files": [], "created": [], "deleted": [], "renamed": []}
+{"time": "2026-12-30 22:40:09", "task": "выведи смайлики которые тебе нравятся", "steps": 1, "ok": true, "files": [], "created": [], "deleted": [], "renamed": []}
+{"time": "2026-12-30 22:40:25", "task": "а остальные?", "steps": 1, "ok": true, "files": [], "created": [], "deleted": [], "renamed": []}
+{"time": "2026-12-30 22:40:54", "task": "из смайликов создай какой нибудь рисунок", "steps": 2, "ok": false, "files": [], "created": [], "deleted": [], "renamed": []}
+{"time": "2026-12-30 22:41:28", "task": "сделай сердечко в виде смалйиков", "steps": 2, "ok": true, "files": [], "created": [], "deleted": [], "renamed": []}
+{"time": "2026-12-30 22:41:40", "task": "1", "steps": 2, "ok": true, "files": ["heart.txt"], "created": ["heart.txt"], "deleted": [], "renamed": []}
+{"time": "2026-12-30 22:42:08", "task": "это не сердце, оно кривое подумай больше", "steps": 1, "ok": true, "files": [], "created": [], "deleted": [], "renamed": []}
+{"time": "2026-12-30 22:42:18", "task": "давай", "steps": 2, "ok": true, "files": ["heart.txt"], "created": [], "deleted": [], "renamed": []}
+{"time": "2026-12-30 22:42:47", "task": "найди информацию в интернете как выглядит сердечкой", "steps": 1, "ok": true, "files": [], "created": [], "deleted": [], "renamed": []}
+{"time": "2026-12-30 22:42:58", "task": "давай", "steps": 2, "ok": true, "files": [], "created": [], "deleted": [], "renamed": []}
+{"time": "2026-12-30 22:43:06", "task": "1", "steps": 2, "ok": true, "files": ["heart.txt"], "created": [], "deleted": [], "renamed": []}
+{"time": "2026-12-30 22:43:47", "task": "нарисуй красивее, найди больше информации", "steps": 3, "ok": true, "files": [], "created": [], "deleted": [], "renamed": []}
+{"time": "2026-12-30 22:44:10", "task": "эмодзи", "steps": 2, "ok": true, "files": ["heart.txt"], "created": [], "deleted": [], "renamed": []}
+{"time": "2026-12-30 22:45:40", "task": "это не сердце найди информацию больше 30 запросов сделай чтобы найти и сделай точь в точь как на сайтах", "steps": 5, "ok": true, "files": [], "created": [], "deleted": [], "renamed": []}
+{"time": "2026-12-30 22:46:10", "task": "теперь сделай как нашел информацию", "steps": 2, "ok": true, "files": [], "created": [], "deleted": [], "renamed": []}
+{"time": "2026-12-30 22:46:26", "task": "делай уже", "steps": 2, "ok": true, "files": ["heart.txt"], "created": [], "deleted": [], "renamed": []}
+{"time": "2026-12-30 22:47:08", "task": "сверху должен быть ущимляться к центру переделай", "steps": 2, "ok": true, "files": ["heart.txt"], "created": [], "deleted": [], "renamed": []}
+{"time": "2026-12-30 22:47:42", "task": "внимательно анализируй как выглядит смайлик сердца и сделай как он только больше", "steps": 2, "ok": false, "files": [], "created": [], "deleted": [], "renamed": []}
+{"time": "2026-12-30 22:48:30", "task": "Создай мне 3д игру где нужно ездить на машине", "steps": 6, "ok": true, "files": [], "created": [], "deleted": [], "renamed": []}
+{"time": "2026-12-30 22:49:13", "task": "сделай его внутри терминала из unicode символов", "steps": 3, "ok": true, "files": [], "created": [], "deleted": [], "renamed": []}
+{"time": "2026-12-30 22:50:02", "task": "ты создал файл?", "steps": 4, "ok": true, "files": [], "created": [], "deleted": [], "renamed": []}
+{"time": "2026-12-30 22:50:13", "task": "попробуй еще раз", "steps": 1, "ok": true, "files": [], "created": [], "deleted": [], "renamed": []}
+{"time": "2026-12-30 22:50:22", "task": "1", "steps": 2, "ok": true, "files": [], "created": [], "deleted": [], "renamed": []}
+{"time": "2026-12-30 22:51:10", "task": "сделай сам весь мне нужен результат просто на питоне файл напиши чтобы в терминале запустил", "steps": 1, "ok": true, "files": [], "created": [], "deleted": [], "renamed": []}
+{"time": "2026-12-30 22:51:15", "task": "не выводи его мне в чат а создай этот файл", "steps": 1, "ok": true, "files": [], "created": [], "deleted": [], "renamed": []}
+{"time": "2026-12-30 22:51:37", "task": "1", "steps": 6, "ok": true, "files": [], "created": [], "deleted": [], "renamed": []}
+{"time": "2026-12-30 22:53:42", "task": "привет", "steps": 1, "ok": true, "files": [], "created": [], "deleted": [], "renamed": []}
+{"time": "2026-12-30 22:53:56", "task": "нафиг не нужно уже это", "steps": 1, "ok": true, "files": [], "created": [], "deleted": [], "renamed": []}
+{"time": "2026-12-30 22:54:08", "task": "как тебя зовут?", "steps": 1, "ok": true, "files": [], "created": [], "deleted": [], "renamed": []}
+{"time": "2026-12-30 22:54:14", "task": "а как меня?", "steps": 1, "ok": true, "files": [], "created": [], "deleted": [], "renamed": []}
+{"time": "2026-12-30 22:54:21", "task": "я тебе говорил", "steps": 1, "ok": true, "files": [], "created": [], "deleted": [], "renamed": []}
+{"time": "2026-12-30 22:54:26", "task": "ярик", "steps": 1, "ok": true, "files": [], "created": [], "deleted": [], "renamed": []}
+{"time": "2026-12-30 22:54:54", "task": "что ты умеешь", "steps": 1, "ok": true, "files": [], "created": [], "deleted": [], "renamed": []}
+{"time": "2026-12-30 22:55:30", "task": "посчитай сколько согласных и гласных в твоем последнем ответе", "steps": 2, "ok": true, "files": [], "created": [], "deleted": [], "renamed": []}
+{"time": "2026-12-30 22:55:49", "task": "пофиг сам сделай", "steps": 2, "ok": true, "files": [], "created": [], "deleted": [], "renamed": []}
+{"time": "2026-12-30 22:56:01", "task": "1", "steps": 1, "ok": true, "files": [], "created": [], "deleted": [], "renamed": []}
+{"time": "2026-12-30 22:56:18", "task": "а сколько букв?", "steps": 1, "ok": true, "files": [], "created": [], "deleted": [], "renamed": []}
+{"time": "2026-12-30 22:56:36", "task": "5656565+434(3434)", "steps": 1, "ok": true, "files": [], "created": [], "deleted": [], "renamed": []}
